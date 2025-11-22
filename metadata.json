@@ -1,0 +1,5 @@
+
+{
+  "name": "DocuChain: Blockchain Document Notary",
+  "description": "A decentralized application (DApp) to register and verify the copyright of academic documents using blockchain technology. Upload a document to create an immutable timestamped record on the Sepolia testnet."
+}
